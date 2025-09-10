@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard App</title>
+  <link rel="stylesheet" href="styles/background.css">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/dashboard.css">
+  <link rel="stylesheet" href="styles/navbar.css">
+  <link rel="stylesheet" href="styles/login.css">
+
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">📝 Tasks</div>
+    <ul>
+      <li><a href="#" id="nav-home" class="active">Home</a></li>
+      <li><a href="#" id="nav-posts" style="display:none;">Posts</a></li>
+      <li><a href="#" id="nav-logout" style="display:none;">Logout</a></li>
+    </ul>
+  </nav>
+
+  <div id="home-section">
+    
+  <div class="box max-w-2xl ">
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+    <div class="home-content">
+      <h1 class="welcome-title">Welcome to Tasks</h1>
+      <p class="welcome-desc">Manage your posts and tasks with style and ease.</p>
+      <button id="go-to-posts">Go to Table</button>
+    </div>
+    <div class="bg-animated"></div>
+  </div>
+  <div id="login-section" class="login-split">
+    <div class="login-left">
+      <form id="login-form" autocomplete="on">
+        <input type="text" id="username" placeholder="Email Address" autocomplete="username">
+        <input type="password" id="password" placeholder="Password" autocomplete="current-password">
+       
+        <div class="login-actions">
+          <button type="button" id="login-btn">Login</button>
+        </div>
+        <div id="login-error"></div>
+      </form>
+      <div class="login-social"></div>
+    </div>
+    <div class="login-right">
+      <div class="login-illustration">
+      </div>
+    </div>
+  </div>
+  <div id="dashboard-section" style="display:none;">
+    <div class="header">
+        <!-- <button id="logout-btn">Logout</button> -->
+        <h2>Dashboard</h2>
+    </div>
+    <div id="posts-section">
+      <h3>Posts</h3>
+      <input type="text" id="new-post" placeholder="New post title">
+      <button id="add-post-btn">Add Post</button>
+      <div id="post-error"></div>
+      <ul id="posts-list"></ul>
+    </div>
+    <div id="pagination"></div>
+  </div>
+  <script src="scripts/app.js"></script>
+  <script src="scripts/auth.js"></script>
+  <script src="scripts/dashboard.js"></script>
+  <script src="scripts/posts.js"></script>
+</body>
+</html>
